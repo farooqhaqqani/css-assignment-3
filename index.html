@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 03 - Nature Website</title>
+  <style>
+    /* Reset & Base Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #000000;
+      color: #ffffff;
+      overflow-x: hidden;
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      background-color: #0d1117; /* Dark charcoal color */
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 40px;
+      height: 60px;
+      position: relative;
+      z-index: 10;
+    }
+
+    /* Left Side: Logo and Menu Links */
+    .nav-left {
+      display: flex;
+      align-items: center;
+      height: 100%;
+    }
+
+    .logo {
+      background-color: #3b82f6; /* Accent blue logo background */
+      color: #ffffff;
+      font-size: 0.95rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      padding: 0 25px;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      height: 100%;
+      align-items: center;
+      padding-left: 10px;
+    }
+
+    .nav-links li a {
+      color: #9cb3c9;
+      text-decoration: none;
+      font-size: 0.85rem;
+      padding: 0 15px;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links li a:hover {
+      color: #ffffff;
+    }
+
+    /* Right Side: About Us link */
+    .nav-right a {
+      color: #9cb3c9;
+      text-decoration: none;
+      font-size: 0.85rem;
+      transition: color 0.2s ease;
+    }
+
+    .nav-right a:hover {
+      color: #ffffff;
+    }
+
+    /* Hero Section with Background Image */
+    .hero {
+      position: relative;
+      height: calc(100vh - 60px); /* Fill the rest of the screen */
+      min-height: 500px;
+      background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+                        url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* Subtitle text */
+    .hero-subtitle {
+      font-size: 1.25rem;
+      font-weight: normal;
+      color: #e2e8f0;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+      text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Main Title (TREES) */
+    .hero-title {
+      font-size: 5rem;
+      font-weight: 700;
+      letter-spacing: 8px;
+      color: #ffffff;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+      text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    }
+
+    /* CTA Button */
+    .btn-start {
+      background-color: #3b82f6; /* Match logo blue */
+      color: #ffffff;
+      border: none;
+      padding: 14px 36px;
+      font-size: 0.9rem;
+      font-weight: bold;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      cursor: pointer;
+      border-radius: 4px;
+      box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-start:hover {
+      background-color: #2563eb;
+      transform: scale(1.03);
+    }
+
+    /* Mobile Responsive adjustments */
+    @media (max-width: 768px) {
+      .navbar {
+        padding: 0 15px;
+      }
+      .logo {
+        padding: 0 15px;
+      }
+      .nav-links li a {
+        padding: 0 8px;
+        font-size: 0.75rem;
+      }
+      .nav-right {
+        display: none; /* Hide About Us on very small screens for clean layout */
+      }
+      .hero-title {
+        font-size: 3.5rem;
+        letter-spacing: 4px;
+      }
+      .hero-subtitle {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <a href="#" class="logo">Nature</a>
+      <ul class="nav-links">
+        <li><a href="#">Course 1</a></li>
+        <li><a href="#">Course 2</a></li>
+        <li><a href="#">Course 3</a></li>
+        <li><a href="#">Course 4</a></li>
+        <li><a href="#">Course 5</a></li>
+      </ul>
+    </div>
+    <div class="nav-right">
+      <a href="#">About Us</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <p class="hero-subtitle">Learn to code with the wisest masters</p>
+    <h1 class="hero-title">Trees</h1>
+    <button class="btn-start">Start Now</button>
+  </header>
+
+</body>
+</html> 
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
